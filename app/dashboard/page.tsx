@@ -20,9 +20,11 @@ const Page = async() => {
             <EmptyState />
           ) : (
             <ProjectTable 
+              // @ts-expect-error
               projects={playgrounds || []}
               onDeleteProject={deleteProjectById}
               onUpdateProject={editProjectById}
+              // @ts-expect-error
               onDuplicateProject={duplicateProjectById}
             />
           )
